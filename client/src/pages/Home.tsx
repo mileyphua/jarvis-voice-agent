@@ -219,9 +219,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="relative z-10 border-t border-primary/20 backdrop-blur-sm">
         <div className="container py-4 text-center">
-          <p className="text-xs text-muted-foreground">
-            Powered by ElevenLabs Voice AI • Speak naturally to interact
-          </p>
+          {/* ElevenLabs ConvAI Widget */}
         </div>
       </footer>
     </div>
